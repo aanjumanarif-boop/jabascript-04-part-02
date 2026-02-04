@@ -1,0 +1,28 @@
+body => kaj
+paramater =>
+
+function functionName(){
+
+    //statement................
+}
+
+function functionName(parameter){
+    //statement.............
+}
+
+Event => Ghotona, Muhurto
+
+Event => onclick Event, onchange even, onblur even, onkeyup even, onkeydown even, onsubmit even, onmouseover even,onmouseout even 
+, onload
+
+
+
+
+
+
+
+
+
+
+
+
